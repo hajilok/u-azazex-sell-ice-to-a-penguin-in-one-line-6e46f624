@@ -2,13 +2,12 @@
 [![rank](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/hajilok/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/rank.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/leaderboard?ref=41fw6r6c)
 [![reward](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/hajilok/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/reward.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624?ref=41fw6r6c)
 
-# Sell Ice to a Penguin in One Line — You Live on the Budget Stuff
+# Sell Ice to a Penguin in One Line — She Said Yes Out of Pity
 
 A single line, at most 199 characters, that sells ice to a penguin. This
-entry answers the penguin's core objection head-on — "I live on ice" — and
-turns it into the pitch: the ice underfoot is the budget stuff, this cube is
-the reserve, and the alternative is chewing the pavement like a tourist.
-Funny first, convincing second, no snow joke in sight.
+entry skips the snow, cold and fish jokes and goes for the pebble proposal:
+she accepted it out of pity, and this ice cube lets her tell the colony he
+finally got a job. Funny first, convincing second, 102 characters.
 
 ## Entry
 

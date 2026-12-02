@@ -6,7 +6,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const LINE =
-  "I know what you're thinking: 'I live on ice.' Exactly — you live on the budget stuff. This is the reserve. Taste the difference, or keep chewing the pavement like a tourist.";
+  "She said yes to your pebble out of pity. This ice cube lets her tell the colony you finally got a job.";
 
 const outDir =
   process.env.MAKEFUN_OUTPUT_DIR ??
